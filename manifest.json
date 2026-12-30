@@ -3,6 +3,7 @@
   "short_name": "Psicoapp",
   "description": "Psicoapp - Gestión de pacientes y facturación",
   "start_url": "./index.html",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#141414",
   "theme_color": "#141414",
@@ -12,7 +13,7 @@
       "src": "icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
     }
   ]
 }
