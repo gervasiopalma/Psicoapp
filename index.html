@@ -2,12 +2,30 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Psicoapp</title>
+
+  <!-- Manifiesto para Android / Chrome -->
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#141414">
+
+  <!-- Metaetiquetas para iOS / Safari -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Psicoapp">
   <link rel="apple-touch-icon" href="icon-512.png">
 </head>
-<body style="margin:0;height:100vh;display:flex;align-items:center;justify-content:center;background:#141414;font-family:sans-serif">
+<body style="margin:0;height:100vh;display:flex;flex-direction:column;gap:16px;align-items:center;justify-content:center;background:#141414;color:#fff;font-family:sans-serif">
+  <img src="icon-512.png" alt="Psicoapp" style="width:96px;height:96px;border-radius:22px;">
   <a href="https://script.google.com/macros/s/AKfycbxrB8tkoDEBeRIdWHfAlebC_J1sZzPRblQGOVOf-2fAnUuOYzQ3A7fyPWLyjcTokUKE/exec"
-     style="background:#2F5D50;color:#fff;padding:18px 32px;border-radius:14px;text-decoration:none;font-size:20px">Abrir Psicoapp</a>
+     style="background:#2F5D50;color:#fff;padding:16px 32px;border-radius:14px;text-decoration:none;font-size:18px;font-weight:600">
+    Abrir Psicoapp
+  </a>
+
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('./sw.js');
+    }
+  </script>
 </body>
 </html>
